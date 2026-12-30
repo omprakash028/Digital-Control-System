@@ -42,15 +42,15 @@ The repository covers the major concepts of digital control systems, from signal
 
 | Module | Topics |
 |:---|:---|
-| 01. Discrete-Time Systems | Sampling, reconstruction, quantization, coding, sample-and-hold circuits and difference equations |
-| 02. Z-Transform | Z-transform properties, inverse transforms and difference equation solutions |
-| 03. Z-Plane Analysis | Pole-zero mapping, stability, transient response, frequency response and root locus |
-| 04. Digital Controller Design | Digital PID, deadbeat control, root locus design and digital compensation |
-| 05. State-Space Analysis | Discrete state-space modeling, state transition matrix, controllability and observability |
+| 1. Discrete-Time Systems | Sampling, reconstruction, quantization, coding, sample-and-hold circuits and difference equations |
+| 2. Z-Transform | Z-transform properties, inverse transforms and difference equation solutions |
+| 3. Z-Plane Analysis | Pole-zero mapping, stability, transient response, frequency response and root locus |
+| 4. Digital Controller Design | Digital PID, deadbeat control, root locus design and digital compensation |
+| 5. State-Space Analysis | Discrete state-space modeling, state transition matrix, controllability and observability |
 
 # Course Materials
 
-## 01. Introduction to Discrete-Time Control Systems
+## 1. Introduction to Discrete-Time Control Systems
 
 The foundation of digital control begins with understanding how continuous-time signals are represented and processed by digital systems.
 
@@ -67,7 +67,7 @@ Topics include:
 
 **Computational focus:** Signal generation, sampling, reconstruction, zero-order hold and aliasing demonstrations using Python and MATLAB.
 
-## 02. The Z-Transform
+## 2. The Z-Transform
 
 The Z-transform provides the mathematical foundation for analyzing discrete-time systems, just as the Laplace transform does for continuous-time systems.
 
@@ -82,7 +82,7 @@ Topics include:
 
 **Computational focus:** Symbolic Z-transform calculations, inverse transforms and verification of analytical solutions using Python and MATLAB.
 
-## 03. Z-Plane and System Analysis
+## 3. Z-Plane and System Analysis
 
 The Z-plane provides a graphical framework for investigating the dynamic behavior and stability of discrete-time systems.
 
@@ -98,7 +98,7 @@ Topics include:
 
 **Computational focus:** Pole-zero plots, stability-region visualization, step-response analysis and root locus demonstrations.
 
-## 04. Digital Controller Design
+## 4. Digital Controller Design
 
 This module focuses on the design and implementation of digital controllers for achieving desired system performance.
 
@@ -114,7 +114,7 @@ Topics include:
 
 **Computational focus:** Digital PID implementation, controller tuning, closed-loop response and performance comparison.
 
-## 05. Discrete-Time State-Space Analysis
+## 5. Discrete-Time State-Space Analysis
 
 State-space methods provide a systematic approach to modeling, analyzing and controlling multivariable discrete-time systems.
 
